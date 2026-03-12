@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="page_title">لوفينج هومز - الرئيسية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="navbar-brand">
+                    <span class="logo-icon">🐾</span>
+                    <span class="logo-text" data-i18n="logo">لوفينج هومز</span>
+                    <div class="controls">
+                        <button id="lang-toggle" class="control-btn">EN</button>
+                        <button id="increase-font" class="control-btn">A+</button>
+                        <button id="decrease-font" class="control-btn">A-</button>
+                        <button id="theme-toggle" class="theme-btn">🌙</button>
+                    </div>
+                </div>
+                <button class="menu-toggle" id="menuToggle">☰</button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" data-i18n="nav_home">الرئيسية</a></li>
+                    <li><a href="housing.html" data-i18n="nav_housing">الإقامة</a></li>
+                    <li><a href="grooming.html" data-i18n="nav_grooming">الاستحمام</a></li>
+                    <li><a href="training.html" data-i18n="nav_training">التدريب</a></li>
+                    <li><a href="nutrition.html" data-i18n="nav_nutrition">التغذية</a></li>
+                    <li><a href="activities.html" data-i18n="nav_activities">الأنشطة</a></li>
+                    <li><a href="medical.html" data-i18n="nav_medical">الطب البيطري</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">📸 المعرض</a></li>
+                    <li><a href="contact.html" data-i18n="nav_contact">اتصل بنا</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-wrapper">
+                <div class="hero-left">
+                    <h1 data-i18n="hero_h1">موطن آمن وفاخر<br>لأصدقائك الأربعة</h1>
+                    <p data-i18n="hero_p">استمتع برعاية متخصصة وحب غير محدود في قلب هونج كونج</p>
+                    <div class="hero-buttons">
+                        <a href="contact.html" class="btn btn-primary" data-i18n="btn_book">احجز الآن</a>
+                        <a href="housing.html" class="btn btn-secondary" data-i18n="btn_discover">اكتشف خدماتنا</a>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <div class="hero-animation">🐕</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="services_h2">خدماتنا المتميزة</h2>
+                <p data-i18n="services_p">اضغط على أي خدمة لمعرفة المزيد</p>
+            </div>
+
+            <div class="icons-grid">
+                <a href="housing.html" class="icon-item">
+                    <div class="icon-display">🏠</div>
+                    <p data-i18n="s_housing">الإقامة الفاخرة</p>
+                </a>
+                <a href="grooming.html" class="icon-item">
+                    <div class="icon-display">🛁</div>
+                    <p data-i18n="s_grooming">الاستحمام والعناية</p>
+                </a>
+                <a href="training.html" class="icon-item">
+                    <div class="icon-display">🎓</div>
+                    <p data-i18n="s_training">التدريب المتخصص</p>
+                </a>
+                <a href="nutrition.html" class="icon-item">
+                    <div class="icon-display">🍗</div>
+                    <p data-i18n="s_nutrition">التغذية المتوازنة</p>
+                </a>
+                <a href="activities.html" class="icon-item">
+                    <div class="icon-display">🎾</div>
+                    <p data-i18n="s_activities">الأنشطة الترفيهية</p>
+                </a>
+                <a href="medical.html" class="icon-item">
+                    <div class="icon-display">⚕️</div>
+                    <p data-i18n="s_medical">الرعاية الطبية</p>
+                </a>
+                <a href="gallery.html" class="icon-item">
+    <div class="icon-display">🖼️</div>
+    <p data-i18n="nav_gallery">معرض الصور</p>
+</a>
+                <a href="contact.html" class="icon-item">
+                    <div class="icon-display">📞</div>
+                    <p data-i18n="s_support">الدعم والتواصل</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div id="chat-bot" class="chat-container">
+        <div class="chat-header">
+            <span data-i18n="bot_name">المساعد الفني 🐾</span>
+            <button id="close-chat" style="background:none; border:none; color:white; cursor:pointer; font-size:1.5rem;">×</button>
+        </div>
+        <div id="chat-box" class="chat-messages">
+            <div class="bot-msg" data-i18n="bot_welcome">مرحباً! كيف يمكنني مساعدتك اليوم؟</div>
+        </div>
+        <div class="chat-input">
+            <input type="text" id="user-input" placeholder="اكتب رسالتك..." data-i18n-placeholder="bot_input">
+            <button id="send-chat" style="background:var(--primary-color); border:none; color:white; padding:5px 15px; border-radius:5px; cursor:pointer;">➔</button>
+        </div>
+    </div>
+    <button id="chat-toggle-btn" class="chat-trigger">💬</button>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4 data-i18n="f_about_h">عن الموقع</h4>
+                    <p data-i18n="f_about_p">لوفينج هومز هو الخيار الأول للعناية بحيوانك الأليف في هونج كونج</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="f_links_h">الروابط السريعة</h4>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav_home">الرئيسية</a></li>
+                        <li><a href="housing.html" data-i18n="nav_housing">الإقامة</a></li>
+                        <li><a href="contact.html" data-i18n="nav_contact">التواصل</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="f_follow">تابعنا</h4>
+                    <p>📱 Facebook | Instagram | Twitter</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer_rights">&copy; 2026 لوفينج هومز - جميع الحقوق محفوظة | صُنع بـ ❤️ للكلاب</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

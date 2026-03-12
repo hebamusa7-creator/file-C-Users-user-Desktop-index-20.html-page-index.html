@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="main-html">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="contact_title">اتصل بنا - لوفينج هومز</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="navbar-brand">
+                    <span class="logo-icon">🐾</span>
+                    <span class="logo-text" data-i18n="logo">لوفينج هومز</span>
+                    
+                    <div class="controls">
+                        <button id="lang-toggle" class="control-btn">EN</button>
+                        <button id="increase-font" class="control-btn" title="تكبير الخط">A+</button>
+                        <button id="decrease-font" class="control-btn" title="تصغير الخط">A-</button>
+                        <button id="theme-toggle" class="theme-btn">🌙</button>
+                    </div>
+                </div>
+                
+                <button class="menu-toggle" id="menuToggle">☰</button>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" data-i18n="nav_home">الرئيسية</a></li>
+                    <li><a href="housing.html" data-i18n="nav_housing">🏠 الإقامة</a></li>
+                    <li><a href="grooming.html" data-i18n="nav_grooming">🛁 الاستحمام</a></li>
+                    <li><a href="training.html" data-i18n="nav_training">🎓 التدريب</a></li>
+                    <li><a href="nutrition.html" data-i18n="nav_nutrition">🍗 التغذية</a></li>
+                    <li><a href="activities.html" data-i18n="nav_activities">🎾 الأنشطة</a></li>
+                    <li><a href="medical.html" data-i18n="nav_medical">⚕️ الطب البيطري</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">📸 المعرض</a></li>
+                    <li><a href="contact.html" data-i18n="nav_contact">📞 اتصل بنا</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1 data-i18n="contact_hero_h1">📞 اتصل بنا</h1>
+            <p data-i18n="contact_hero_p">نحن هنا للإجابة على جميع استفساراتك</p>
+        </div>
+    </section>
+
+    <section class="contact-page">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-form-section">
+                    <h2 data-i18n="form_title">أرسل لنا رسالة</h2>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label data-i18n="lbl_name">اسمك</label>
+                            <input type="text" data-i18n-placeholder="ph_name" placeholder="أدخل اسمك" required>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="lbl_email">بريدك الإلكتروني</label>
+                            <input type="email" data-i18n-placeholder="ph_email" placeholder="أدخل بريدك الإلكتروني" required>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="lbl_phone">رقم هاتفك</label>
+                            <input type="tel" data-i18n-placeholder="ph_phone" placeholder="أدخل رقم هاتفك">
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="lbl_dog_name">اسم كلبك</label>
+                            <input type="text" data-i18n-placeholder="ph_dog_name" placeholder="اسم كلبك">
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="lbl_service">الخدمة المطلوبة</label>
+                            <select required>
+                                <option value="" data-i18n="opt_default">اختر الخدمة</option>
+                                <option data-i18n="opt_1">الإقامة الفاخرة</option>
+                                <option data-i18n="opt_2">الاستحمام والعناية</option>
+                                <option data-i18n="opt_3">التدريب المتخصص</option>
+                                <option data-i18n="opt_4">التغذية المتوازنة</option>
+                                <option data-i18n="opt_5">الأنشطة الترفيهية</option>
+                                <option data-i18n="opt_6">الرعاية الطبية</option>
+                                <option data-i18n="opt_7">استفسار عام</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="lbl_msg">رسالتك</label>
+                            <textarea data-i18n-placeholder="ph_msg" placeholder="اترك لنا رسالتك..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" data-i18n="btn_send">إرسال الرسالة</button>
+                    </form>
+                </div>
+
+                <div class="contact-info-section">
+                    <h2 data-i18n="info_title">معلومات التواصل</h2>
+                    
+                    <div class="info-items">
+                        <div class="info-item">
+                            <span class="info-icon">📍</span>
+                            <div>
+                                <h4 data-i18n="info_addr_h">العنوان</h4>
+                                <p data-i18n="info_addr_p">هونج كونج - شارع الحيوانات الأليفة 123<br>المنطقة: وسط هونج كونج</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <span class="info-icon">📞</span>
+                            <div>
+                                <h4 data-i18n="info_phone_h">الهاتف</h4>
+                                <p dir="ltr">+852 2345 6789<br>+852 9876 5432</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <span class="info-icon">✉️</span>
+                            <div>
+                                <h4 data-i18n="info_mail_h">البريد الإلكتروني</h4>
+                                <p>info@lovinghomes.hk<br>booking@lovinghomes.hk</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <span class="info-icon">🕐</span>
+                            <div>
+                                <h4 data-i18n="info_hours_h">ساعات العمل</h4>
+                                <p data-i18n="info_hours_p">السبت - الخميس<br>08:00 ص - 08:00 م<br>الجمعة: 10:00 ص - 06:00 م</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quick-links">
+                        <h3 data-i18n="quick_links_h">روابط سريعة</h3>
+                        <a href="housing.html" data-i18n="link_book">الحجز السريع للإقامة</a>
+                        <a href="medical.html" data-i18n="link_med">طلب استشارة طبية</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p data-i18n="footer_rights">&copy; 2026 لوفينج هومز - جميع الحقوق محفوظة | صُنع بـ ❤️ للكلاب</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
